@@ -330,7 +330,7 @@ export default function Home() {
               <div className="card-tag">Metric</div>
               <div className="card-title">M-RFT Coherence Metric</div>
               <p className="card-text">A formal index of cross-level coordination. Pre-empirical. Designed for lab validation with neuroimaging partners.</p>
-              <div className="card-date embargo">2026 · Embargo lifts June 1</div>
+              <div className="card-date">2026 · Published</div>
             </a>
             <a href="/root-knowledge" className="card-wrapper">
               <div className="card-tag">Human-AI</div>
@@ -341,8 +341,8 @@ export default function Home() {
             <a href="/n-of-1" className="card-wrapper">
               <div className="card-tag">Longitudinal Study</div>
               <div className="card-title">Root Extension — N=1</div>
-              <p className="card-text">321 sessions across 23 active days. Coherence tracked via Apple Watch HRV, interoceptive task, and narrative scoring. Preliminary data complete.</p>
-              <div className="card-date embargo">2026 · Embargo lifts June 1</div>
+              <p className="card-text">53 check-ins (321 recorded data points) across 23 active days. Coherence tracked via Apple Watch HRV, interoceptive task, and narrative scoring. Preliminary data complete.</p>
+              <div className="card-date">2026 · Published</div>
             </a>
           </div>
         </section>
@@ -364,21 +364,43 @@ export default function Home() {
               </div>
               <div className="paper-cta-action">Read on Zenodo ↗</div>
             </a>
-            <a href="/contact" className="paper-cta-card embargoed">
+            <a href="https://doi.org/10.5281/zenodo.19423115" target="_blank" rel="noopener noreferrer" className="paper-cta-card">
               <div>
                 <div className="paper-cta-title">M-RFT Coherence Metric</div>
-                <div className="paper-cta-doi">10.5281/zenodo.19423115 · Embargo lifts June 1, 2026</div>
+                <div className="paper-cta-doi">10.5281/zenodo.19423115</div>
               </div>
-              <div className="paper-cta-action">Request early access →</div>
+              <div className="paper-cta-action">Read on Zenodo ↗</div>
             </a>
-            <a href="/contact" className="paper-cta-card embargoed">
+            <a href="https://doi.org/10.5281/zenodo.20261109" target="_blank" rel="noopener noreferrer" className="paper-cta-card">
               <div>
                 <div className="paper-cta-title">Before Fragmentation — N=1 Longitudinal Study</div>
-                <div className="paper-cta-doi">10.5281/zenodo.20261109 · Embargo lifts June 1, 2026</div>
+                <div className="paper-cta-doi">10.5281/zenodo.20261109</div>
               </div>
-              <div className="paper-cta-action">Request early access →</div>
+              <div className="paper-cta-action">Read on Zenodo ↗</div>
             </a>
           </div>
+        </div>
+
+        <div className="implications-block">
+          <div className="implications-label">Talks</div>
+          <ul className="implications-list">
+            <li><div className="impl-dot" /><span><strong>Root Frequency Theory: A Multiscale Framework for Measuring Coherence Through Active Inference</strong><br />Active Inference Institute · GuestStream · October 16, 2026 · <a href="https://www.youtube.com/watch?v=d2BFJx7dWTQ" target="_blank" rel="noopener noreferrer" style={{ color: "#111" }}>Watch ↗</a></span></li>
+            <li><div className="impl-dot" /><span><strong>Root Frequency Theory: An Integrative Framework for the Continuity of Lived Experience</strong><br />6th Applied Active Inference Symposium · Day 1 · November 12, 2026 · <a href="https://www.youtube.com/watch?v=-v4IaFY9MZI&t=10924s" target="_blank" rel="noopener noreferrer" style={{ color: "#111" }}>Watch (starts 3:02:04) ↗</a> · <a href="https://www.biancaavanzo.com/activeinference.html" target="_blank" rel="noopener noreferrer" style={{ color: "#111" }}>Slides ↗</a></span></li>
+          </ul>
+        </div>
+
+        <div className="implications-block">
+          <div className="implications-label">Timeline</div>
+          <ul className="implications-list">
+            <li><div className="impl-dot" /><span><strong>Dec 2024</strong> — Structured first-person observation of fragmentation, interoception, and self-continuity begins.</span></li>
+            <li><div className="impl-dot" /><span><strong>Feb 2026</strong> — Root Frequency Theory published on Zenodo.</span></li>
+            <li><div className="impl-dot" /><span><strong>Apr 2026</strong> — Root Extension built; longitudinal N=1 data collection begins.</span></li>
+            <li><div className="impl-dot" /><span><strong>May 2026</strong> — Root Knowledge published on Zenodo.</span></li>
+            <li><div className="impl-dot" /><span><strong>Jun 2026</strong> — M-RFT metric and N=1 longitudinal papers made public.</span></li>
+            <li><div className="impl-dot" /><span><strong>Oct 2026</strong> — GuestStream at the Active Inference Institute.</span></li>
+            <li><div className="impl-dot" /><span><strong>Nov 2026</strong> — Talk at the 6th Applied Active Inference Symposium.</span></li>
+            <li><div className="impl-dot" /><span><strong>2027</strong> — Member, Active Inference Institute Scientific Advisory Board.</span></li>
+          </ul>
         </div>
 
         <div className="implications-block">

@@ -173,7 +173,7 @@ export default function ResearchOverview() {
                     <p>
                         The metric is a heuristic instrument in early-stage development — not a validated clinical tool, but a theoretically grounded framework for generating and testing hypotheses about cross-level coordination that prior instruments had not attempted to capture in integrated form. Full technical specification is available in the embargoed preprint.
                     </p>
-                    <p className="embargo-note">Full paper: Avanzo, 2026b · DOI: 10.5281/zenodo.19423115 · Embargo lifts June 1, 2026</p>
+                    <p className="embargo-note">Full paper: Avanzo, 2026b · DOI: <a href="https://doi.org/10.5281/zenodo.19423115" target="_blank" rel="noopener noreferrer">10.5281/zenodo.19423115</a></p>
                 </div>
 
                 <div className="divider" />
@@ -183,12 +183,12 @@ export default function ResearchOverview() {
                     <div className="section-head">Contribution 3</div>
                     <h2>Root Extension — N=1 Longitudinal Study</h2>
                     <p>
-                        The Root Extension iOS application implements the three-stage M-RFT protocol in an ecological daily-use format. The N=1 study (Avanzo, 2026d) uses the researcher as subject; the application is simultaneously the intervention and the measurement instrument — a design consistent with the self-as-instrument tradition in neurophenomenological research (Varela, 1996; Petitmengin, 2006). Preliminary data from 321 sessions across 23 active measurement days (April–May 2026) support the feasibility of the measurement architecture and identify key patterns warranting formal investigation in a controlled design.
+                        The Root Extension iOS application implements the three-stage M-RFT protocol in an ecological daily-use format. The N=1 study (Avanzo, 2026d) uses the researcher as subject; the application is simultaneously the intervention and the measurement instrument — a design consistent with the self-as-instrument tradition in neurophenomenological research (Varela, 1996; Petitmengin, 2006). Preliminary data from 53 check-ins (321 recorded data points) across 23 active measurement days (April–May 2026) support the feasibility of the measurement architecture and identify key patterns warranting formal investigation in a controlled design.
                     </p>
                     <p>
                         Of particular theoretical interest is a pattern of divergence between the metric's output and subjective self-report, consistent with predictions from interoceptive predictive coding frameworks regarding the relationship between felt coherence and underlying regulatory state. A formal N=20–40 validation trial under institutional IRB oversight is planned for 2027.
                     </p>
-                    <p className="embargo-note">Full paper: Avanzo, 2026d · DOI: 10.5281/zenodo.20261109 · Embargo lifts June 1, 2026</p>
+                    <p className="embargo-note">Full paper: Avanzo, 2026d · DOI: <a href="https://doi.org/10.5281/zenodo.20261109" target="_blank" rel="noopener noreferrer">10.5281/zenodo.20261109</a></p>
                 </div>
 
                 <div className="divider" />

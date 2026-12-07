@@ -87,8 +87,11 @@ export default function AboutTheAuthor() {
             {[
               { date: "Published", text: "Root Frequency Theory — Zenodo, February 2026. DOI: 10.5281/zenodo.18905376." },
               { date: "Published", text: "Root Knowledge — Embodied knowledge as a foundation for coherent human–AI interaction. Zenodo, May 2026. DOI: 10.5281/zenodo.20060589." },
-              { date: "Embargo Jun 1", text: "M-RFT Coherence Metric — registered preprint. DOI: 10.5281/zenodo.19423115. Available to academic collaborators upon request." },
-              { date: "Embargo Jun 1", text: "Before Fragmentation — N=1 longitudinal study. DOI: 10.5281/zenodo.20261109. 321 sessions, April–May 2026." },
+              { date: "Published", text: "M-RFT Coherence Metric — preprint. Zenodo, 2026. DOI: 10.5281/zenodo.19423115." },
+              { date: "Published", text: "Before Fragmentation — N=1 longitudinal study. DOI: 10.5281/zenodo.20261109. 53 check-ins (321 recorded data points), April–May 2026." },
+              { date: "Oct 2026", text: "GuestStream, Active Inference Institute — Root Frequency Theory: A Multiscale Framework for Measuring Coherence Through Active Inference." },
+              { date: "Nov 2026", text: "Talk, 6th Applied Active Inference Symposium — Root Frequency Theory: An Integrative Framework for the Continuity of Lived Experience." },
+              { date: "2027", text: "Member, Scientific Advisory Board, Active Inference Institute." },
               { date: "Targeting", text: "PhD — interoception, computational psychiatry, or neuroscience-AI. Applications in progress." },
             ].map(({ date, text }) => (
               <div key={text} style={{ display: "flex", gap: 16, alignItems: "flex-start", padding: "12px 0", borderBottom: "1px solid #f0f0f0" }}>

@@ -150,14 +150,14 @@ export default function Metric() {
                     <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: "clamp(16px, 2vw, 20px)", fontWeight: 400, color: "#555", lineHeight: 1.6, marginBottom: 24 }}>Operational Proxy for Multiscale Integration</p>
                     <div style={{ display: "flex", gap: 24, flexWrap: "wrap" as const, alignItems: "center", fontSize: 12, color: "#888", fontFamily: "system-ui" }}>
                         <span>Bianca Avanzo · Independent Researcher</span>
-                        <a href="/contact" style={{ color: "#a07800", textDecoration: "none", borderBottom: "1px solid #e8d98a" }}>Request early access →</a>
+                        <a href="https://doi.org/10.5281/zenodo.19423115" target="_blank" rel="noopener noreferrer" style={{ color: "#a07800", textDecoration: "none", borderBottom: "1px solid #e8d98a" }}>Read on Zenodo ↗</a>
                     </div>
                 </div>
 
                 <div className="embargo-banner">
                     <div>
-                        <div className="embargo-label">📄 Embargoed Preprint</div>
-                        <div className="embargo-text">Full paper publicly available June 1, 2026. Early access available to researchers upon request.</div>
+                        <div className="embargo-label">📄 Published Preprint</div>
+                        <div className="embargo-text">The full paper is publicly available on Zenodo.</div>
                         <div className="embargo-doi">DOI: 10.5281/zenodo.19423115</div>
                     </div>
                 </div>
@@ -198,7 +198,7 @@ export default function Metric() {
                         A central observation was the apparent relationship between the structured organization of knowledge and shifts in internal regulatory dynamics. This led to the hypothesis that the acquisition of higher-order symbolic structure may function as a stabilizing constraint on lower-level biological and neural variability — the core mechanism the metric is designed to track.
                     </p>
                     <p>
-                        The full technical specification, mathematical derivation, and research implications are in the full paper, available <a href="/contact" style={{ color: "#111", textDecoration: "underline" }}>upon request</a> until June 1. What follows is the experimental protocol and an illustrative case example.
+                        The full technical specification, mathematical derivation, and research implications are in the full paper, available <a href="https://doi.org/10.5281/zenodo.19423115" target="_blank" rel="noopener noreferrer" style={{ color: "#111", textDecoration: "underline" }}>on Zenodo</a>. What follows is the experimental protocol and an illustrative case example.
                     </p>
                 </div>
 
@@ -318,7 +318,7 @@ export default function Metric() {
                         The M-RFT metric represents an attempt to move beyond the description of fragmentation toward its measurement. By treating Epistemic Synchrony (Kₑ) as a potentially manipulable variable — introduced at the symbolic layer and tracked across biological and neural indices — this framework opens a tractable research pathway into the dynamics of self-coherence under conditions of informational entropy.
                     </p>
                     <p>
-                        Preliminary N=1 data from 321 sessions (Avanzo, 2026d) supports measurement feasibility and identifies a key pattern: M score and subjective coherence diverge (r = .186), suggesting the metric captures pre-reflective regulatory state not accessible to conscious self-report. This is a theoretically predicted finding, not a validity failure. It motivates the N=20–40 validation trial planned for 2027.
+                        Preliminary N=1 data from 53 check-ins (321 recorded data points; Avanzo, 2026d) supports measurement feasibility and identifies a key pattern: M score and subjective coherence diverge (r = .186), suggesting the metric captures pre-reflective regulatory state not accessible to conscious self-report. This is a theoretically predicted finding, not a validity failure. It motivates the N=20–40 validation trial planned for 2027.
                     </p>
                 </div>
 

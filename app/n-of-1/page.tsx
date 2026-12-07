@@ -307,9 +307,9 @@ export default function NOf1() {
                 <p className="hero-subtitle">A self-as-instrument protocol tracking coherence across physiological, interoceptive, and narrative layers in real time</p>
                 <div className="hero-meta">
                     <span>Bianca Avanzo · Independent Researcher</span>
-                    <span>321 sessions · 23 active days · April 16 – May 14, 2026</span>
+                    <span>53 check-ins · 321 recorded data points · 23 active days · April 16 – May 14, 2026</span>
                     <span>HRV + heartbeat task + narrative scoring</span>
-                    <span className="embargo-badge">Paper embargo lifts June 1 · 10.5281/zenodo.20261109</span>
+                    <a className="embargo-badge" href="https://doi.org/10.5281/zenodo.20261109" target="_blank" rel="noopener noreferrer" style={{ textDecoration: "none" }}>Paper published · 10.5281/zenodo.20261109 ↗</a>
                 </div>
 
                 {/* APP PROTOTYPE */}
@@ -320,8 +320,8 @@ export default function NOf1() {
                 <div className="section-label" style={{ marginBottom: 16 }}>Preliminary data — April 16 to May 14, 2026</div>
                 <div className="stat-row">
                     <div className="stat-card">
-                        <div className="stat-val">321</div>
-                        <div className="stat-label">Sessions logged</div>
+                        <div className="stat-val">53</div>
+                        <div className="stat-label">Check-ins (321 data points)</div>
                     </div>
                     <div className="stat-card">
                         <div className="stat-val">3.79</div>
@@ -433,7 +433,7 @@ export default function NOf1() {
                         {[
                             { date: "Dec 2024", color: "#888", event: "Longitudinal self-tracking begins", desc: "Daily journaling, symptom mapping, and sustained inner work. Neurophenomenological observation of one's own experiential field — fragmentation patterns, recovery trajectories, and the relationship between narrative reframing and physiological shift." },
                             { date: "Feb 2026", color: "#444", event: "Root Frequency Theory published · M-RFT metric registered", desc: "Fourteen months of first-person observation crystallize into a formal framework. C0–C4 nested architecture. Preprint registered with DOI." },
-                            { date: "Apr–May 2026", color: "#27ae60", event: "N=1 data collection complete — 321 sessions", desc: "321 sessions across 23 active measurement days. M scores ranging from 0.22 (acute fragmentation) to 10.00 (full physiological resilience). Key finding: low correlation (r = .186) between M score and subjective coherence — interpreted as theoretically significant evidence of interoceptive misalignment in high-SPS systems." },
+                            { date: "Apr–May 2026", color: "#27ae60", event: "N=1 data collection complete — 53 check-ins", desc: "53 check-ins (321 recorded data points) across 23 active measurement days. M scores ranging from 0.22 (acute fragmentation) to 10.00 (full physiological resilience). Key finding: low correlation (r = .186) between M score and subjective coherence — interpreted as theoretically significant evidence of interoceptive misalignment in high-SPS systems." },
                             { date: "Jun 1, 2026", color: "#27ae60", event: "Embargo lift — all papers go public", desc: "M-RFT metric paper (zenodo.19423115), N=1 longitudinal paper (zenodo.20261109), and website launch. Four papers now publicly available." },
                             { date: "Oct 2026", color: "#bbb", event: "N=20 TestFlight protocol design", desc: "Design phase for formal N=20–40 within-subject validation trial. PhD institutional collaboration application in progress." },
                             { date: "2027", color: "#bbb", event: "IRB-approved validation trial", desc: "Formal N=20–40 clinical validation trial under institutional IRB oversight. Empirical calibration of M-RFT thresholds. Peer-reviewed journal submission." },
