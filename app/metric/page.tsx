@@ -323,7 +323,6 @@ export default function Metric() {
                 </div>
 
                 <div className="cta-block">
-                    <a href="https://doi.org/10.5281/zenodo.19423115" target="_blank" rel="noopener noreferrer" className="cta-link primary">Read the full paper on Zenodo ↗</a>
                     <a href="/n-of-1" className="cta-link">N=1 Study →</a>
                     <a href="/" className="cta-link">← Back to Root Lab</a>
                 </div>
