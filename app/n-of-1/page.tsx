@@ -461,13 +461,12 @@ export default function NOf1() {
                 </div>
 
                 <div className="cta-block">
-                    <a href="/contact" className="cta-link" style={{ background: "#111", color: "#fff", borderColor: "#111" }}>Request protocol details →</a>
                     <a href="/metric" className="cta-link">M-RFT Coherence Metric →</a>
                     <a href="/" className="cta-link">← Back to Root Lab</a>
                 </div>
 
                 <p className="disclaimer">
-                    This protocol is conducted as independent research, not as a clinical intervention. Preliminary data collection is complete (April–May 2026). All findings are pre-empirical and hypothesis-generating only. IRB review will be required before any formal clinical trial. Full paper: Avanzo, B. (2026). Before Fragmentation: A Longitudinal N=1 Study. Zenodo. https://doi.org/10.5281/zenodo.20261109 — embargo lifts June 1, 2026.
+                    This protocol is conducted as independent research, not as a clinical intervention. Preliminary data collection is complete (April–May 2026). All findings are pre-empirical and hypothesis-generating only. IRB review will be required before any formal clinical trial. Full paper: Avanzo, B. (2026). Before Fragmentation: A Longitudinal N=1 Study. Zenodo. https://doi.org/10.5281/zenodo.20261109.
                 </p>
             </main>
         </>

@@ -105,15 +105,10 @@ export default function Contact() {
                         <div>
                             <p style={labelStyle}>Topics</p>
                             <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                                {["Academic mentorship", "Research collaboration", "M-RFT technical paper request", "Press / media", "Other"].map((t) => (
+                                {["Academic mentorship", "Research collaboration", "Press / media", "Other"].map((t) => (
                                     <span key={t} style={{ fontSize: 13, color: "#666", lineHeight: 1.5 }}>— {t}</span>
                                 ))}
                             </div>
-                        </div>
-                        <div style={{ borderTop: "1px solid #eee", paddingTop: 20 }}>
-                            <p style={{ fontSize: 13, color: "#aaa", lineHeight: 1.7, fontStyle: "italic" }}>
-                                To request the M-RFT technical paper, select that subject or include it in your message.
-                            </p>
                         </div>
                     </div>
 
@@ -142,7 +137,6 @@ export default function Contact() {
                                         <option value="" disabled>Select a topic</option>
                                         <option value="Academic mentorship">Academic mentorship</option>
                                         <option value="Research collaboration">Research collaboration</option>
-                                        <option value="Request: M-RFT Technical Paper">Request: M-RFT Technical Paper</option>
                                         <option value="Press / media">Press / media</option>
                                         <option value="Other">Other</option>
                                     </select>

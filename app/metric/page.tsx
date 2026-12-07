@@ -145,7 +145,7 @@ export default function Metric() {
                 <a href="/" className="back">← Back</a>
 
                 <div style={{ marginBottom: 32 }}>
-                    <div style={{ fontSize: 10, fontWeight: 600, color: "#a07800", textTransform: "uppercase" as const, letterSpacing: "0.14em", fontFamily: "system-ui", marginBottom: 16 }}>Embargoed · Lifts June 1, 2026</div>
+                    <div style={{ fontSize: 10, fontWeight: 600, color: "#a07800", textTransform: "uppercase" as const, letterSpacing: "0.14em", fontFamily: "system-ui", marginBottom: 16 }}>Published preprint · Zenodo</div>
                     <h1 style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: "clamp(32px, 5vw, 52px)", fontWeight: 500, color: "#111", lineHeight: 1.15, marginBottom: 16 }}>M-RFT Coherence Metric</h1>
                     <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: "clamp(16px, 2vw, 20px)", fontWeight: 400, color: "#555", lineHeight: 1.6, marginBottom: 24 }}>Operational Proxy for Multiscale Integration</p>
                     <div style={{ display: "flex", gap: 24, flexWrap: "wrap" as const, alignItems: "center", fontSize: 12, color: "#888", fontFamily: "system-ui" }}>
@@ -323,7 +323,7 @@ export default function Metric() {
                 </div>
 
                 <div className="cta-block">
-                    <a href="/contact" className="cta-link primary">Request full paper →</a>
+                    <a href="https://doi.org/10.5281/zenodo.19423115" target="_blank" rel="noopener noreferrer" className="cta-link primary">Read the full paper on Zenodo ↗</a>
                     <a href="/n-of-1" className="cta-link">N=1 Study →</a>
                     <a href="/" className="cta-link">← Back to Root Lab</a>
                 </div>
@@ -332,8 +332,8 @@ export default function Metric() {
                     <h3>References</h3>
                     <ol>
                         <li>Avanzo, B. (2026a). <em>Root Frequency Theory: An integrative framework for the continuity of lived experience.</em> Zenodo. <a href="https://doi.org/10.5281/zenodo.18905376" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.18905376</a></li>
-                        <li>Avanzo, B. (2026b). <em>Multiscale integration of interoceptive signals and narrative scaffolding: Can systemic coherence be formally measured? (M-RFT).</em> Zenodo. https://doi.org/10.5281/zenodo.19423115 [Embargo lifts June 1, 2026]</li>
-                        <li>Avanzo, B. (2026d). <em>Before fragmentation: A longitudinal N=1 study of pre-symptomatic coherence across physiological, interoceptive, and narrative layers.</em> Zenodo. https://doi.org/10.5281/zenodo.20261109 [Embargo lifts June 1, 2026]</li>
+                        <li>Avanzo, B. (2026b). <em>Multiscale integration of interoceptive signals and narrative scaffolding: Can systemic coherence be formally measured? (M-RFT).</em> Zenodo. https://doi.org/10.5281/zenodo.19423115</li>
+                        <li>Avanzo, B. (2026d). <em>Before fragmentation: A longitudinal N=1 study of pre-symptomatic coherence across physiological, interoceptive, and narrative layers.</em> Zenodo. https://doi.org/10.5281/zenodo.20261109</li>
                         <li>Friston, K. (2010). The free-energy principle: A unified brain theory? <em>Nature Reviews Neuroscience, 11</em>(2), 127–138. <a href="https://doi.org/10.1038/nrn2787" target="_blank" rel="noopener">https://doi.org/10.1038/nrn2787</a></li>
                         <li>Garfinkel, S. N., Seth, A. K., Barrett, A. B., Suzuki, K., &amp; Critchley, H. D. (2015). Knowing your own heart: Distinguishing interoceptive accuracy from interoceptive awareness. <em>Biological Psychology, 104,</em> 65–74.</li>
                         <li>Tononi, G. (2004). An information integration theory of consciousness. <em>BMC Neuroscience, 5,</em> 42. <a href="https://doi.org/10.1186/1471-2202-5-42" target="_blank" rel="noopener">https://doi.org/10.1186/1471-2202-5-42</a></li>

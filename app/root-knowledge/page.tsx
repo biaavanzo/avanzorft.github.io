@@ -284,7 +284,7 @@ export default function RootKnowledge() {
           <div className="section-label">Limitations</div>
           <h2 className="section-title">What this work does not claim</h2>
           <p>This framework remains in its early conceptual stages. The theoretical architecture and design principles proposed here have not yet been empirically validated, and claims about effectiveness await systematic testing. What is offered here is not a finished system, but a structured proposal: grounded in established research, internally consistent, and designed to generate testable predictions.</p>
-          <p>A companion paper introduces the M-RFT metric — a preliminary mathematical index designed to estimate coherence across layers of the human system. The N=1 longitudinal study using the Root Extension application provides preliminary feasibility data. Both are embargoed until June 1, 2026 and available upon request for academic or research purposes. Full empirical validation requires multimodal data collection combining physiological, neuroimaging, and narrative measures — the target of the planned N=20–40 validation trial.</p>
+          <p>A companion paper introduces the M-RFT metric — a preliminary mathematical index designed to estimate coherence across layers of the human system. The N=1 longitudinal study using the Root Extension application provides preliminary feasibility data. Both papers are publicly available on Zenodo. Full empirical validation requires multimodal data collection combining physiological, neuroimaging, and narrative measures — the target of the planned N=20–40 validation trial.</p>
         </div>
 
         <div className="cta-block">

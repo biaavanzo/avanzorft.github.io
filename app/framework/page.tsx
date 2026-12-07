@@ -324,7 +324,7 @@ export default function ThePaper() {
                 {/* CTA BLOCK */}
                 <div className="cta-block">
                     <a href="https://doi.org/10.5281/zenodo.18905376" target="_blank" rel="noopener noreferrer" className="cta-link primary">Read full paper on Zenodo ↗</a>
-                    <a href="/contact" className="cta-link">Request M-RFT metric →</a>
+                    <a href="https://doi.org/10.5281/zenodo.19423115" target="_blank" rel="noopener noreferrer" className="cta-link">Read the M-RFT paper ↗</a>
                     <a href="/" className="cta-link">← Back to Root Lab</a>
                 </div>
 
